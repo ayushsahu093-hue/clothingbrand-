@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #f7f5f0;
+  --foreground: #24231f;
+  --card: #fffdf8;
+  --card-foreground: #24231f;
+  --muted-foreground: #656055;
+  --border: #d6d1c7;
+  --ring: #706352;
+}
+
+.dark {
+  --background: #23221e;
+  --foreground: #f7f5f0;
+  --card: #302e28;
+  --card-foreground: #f7f5f0;
+  --muted-foreground: #b9b2a5;
+  --border: #5a554b;
+  --ring: #c9bda9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+/* Inline component styles also reference these two Tailwind tokens. */
+:root {
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
