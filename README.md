@@ -9,9 +9,11 @@ Use the button below to create a Netlify deployment. After the first successful 
 <!-- Replace the example address with your production URL, then uncomment this line.
 [Open the live demo](https://your-site-name.netlify.app)
 -->
+ You can check this website's live demo. 
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ayushsahu093-hue/clothingbrand-)
+ https://ayushclothing.netlify.app/ 
 
+ 
 ## Run locally
 
 Use Node.js 24 and npm. From the repository root, run:
